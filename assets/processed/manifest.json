@@ -1,0 +1,347 @@
+{
+  "expressions": {
+    "01_happy_wink": {
+      "file": "01_happy_wink.png",
+      "width": 266,
+      "height": 235,
+      "source_cell_box": [
+        0,
+        0,
+        266,
+        240
+      ]
+    },
+    "02_neutral": {
+      "file": "02_neutral.png",
+      "width": 262,
+      "height": 232,
+      "source_cell_box": [
+        253,
+        0,
+        515,
+        240
+      ]
+    },
+    "03_surprised": {
+      "file": "03_surprised.png",
+      "width": 262,
+      "height": 229,
+      "source_cell_box": [
+        507,
+        0,
+        770,
+        240
+      ]
+    },
+    "04_angry": {
+      "file": "04_angry.png",
+      "width": 260,
+      "height": 232,
+      "source_cell_box": [
+        759,
+        0,
+        1024,
+        240
+      ]
+    },
+    "05_sad": {
+      "file": "05_sad.png",
+      "width": 264,
+      "height": 223,
+      "source_cell_box": [
+        0,
+        221,
+        266,
+        451
+      ]
+    },
+    "06_sleepy": {
+      "file": "06_sleepy.png",
+      "width": 261,
+      "height": 229,
+      "source_cell_box": [
+        253,
+        221,
+        515,
+        451
+      ]
+    },
+    "07_joyful": {
+      "file": "07_joyful.png",
+      "width": 263,
+      "height": 225,
+      "source_cell_box": [
+        507,
+        221,
+        770,
+        451
+      ]
+    },
+    "08_excited_stars": {
+      "file": "08_excited_stars.png",
+      "width": 257,
+      "height": 223,
+      "source_cell_box": [
+        759,
+        221,
+        1024,
+        451
+      ]
+    },
+    "09_crying": {
+      "file": "09_crying.png",
+      "width": 266,
+      "height": 233,
+      "source_cell_box": [
+        0,
+        443,
+        266,
+        682
+      ]
+    },
+    "10_blushing": {
+      "file": "10_blushing.png",
+      "width": 253,
+      "height": 236,
+      "source_cell_box": [
+        253,
+        443,
+        515,
+        682
+      ]
+    },
+    "11_curious": {
+      "file": "11_curious.png",
+      "width": 259,
+      "height": 235,
+      "source_cell_box": [
+        507,
+        443,
+        770,
+        682
+      ]
+    },
+    "12_begging_hearts": {
+      "file": "12_begging_hearts.png",
+      "width": 257,
+      "height": 227,
+      "source_cell_box": [
+        759,
+        443,
+        1024,
+        682
+      ]
+    }
+  },
+  "body_parts": {
+    "body_sitting": {
+      "file": "body_sitting.png",
+      "width": 343,
+      "height": 386,
+      "source_box": [
+        10,
+        28,
+        360,
+        424
+      ]
+    },
+    "head_wink": {
+      "file": "head_wink.png",
+      "width": 403,
+      "height": 340,
+      "source_box": [
+        360,
+        2,
+        764,
+        348
+      ]
+    },
+    "ear_left": {
+      "file": "ear_left.png",
+      "width": 136,
+      "height": 189,
+      "source_box": [
+        752,
+        70,
+        888,
+        270
+      ]
+    },
+    "ear_right": {
+      "file": "ear_right.png",
+      "width": 136,
+      "height": 195,
+      "source_box": [
+        888,
+        70,
+        1024,
+        270
+      ]
+    },
+    "eye_left": {
+      "file": "eye_left.png",
+      "width": 109,
+      "height": 81,
+      "source_box": [
+        718,
+        326,
+        834,
+        426
+      ]
+    },
+    "eye_right": {
+      "file": "eye_right.png",
+      "width": 111,
+      "height": 84,
+      "source_box": [
+        904,
+        326,
+        1022,
+        428
+      ]
+    },
+    "nose": {
+      "file": "nose.png",
+      "width": 26,
+      "height": 18,
+      "source_box": [
+        372,
+        448,
+        406,
+        476
+      ]
+    },
+    "mouth_fangs_a": {
+      "file": "mouth_fangs_a.png",
+      "width": 64,
+      "height": 55,
+      "source_box": [
+        458,
+        466,
+        532,
+        532
+      ]
+    },
+    "mouth_surprised": {
+      "file": "mouth_surprised.png",
+      "width": 51,
+      "height": 54,
+      "source_box": [
+        556,
+        466,
+        616,
+        532
+      ]
+    },
+    "mouth_fangs_b": {
+      "file": "mouth_fangs_b.png",
+      "width": 62,
+      "height": 54,
+      "source_box": [
+        642,
+        466,
+        714,
+        532
+      ]
+    },
+    "leg_front_left": {
+      "file": "leg_front_left.png",
+      "width": 141,
+      "height": 279,
+      "source_box": [
+        8,
+        498,
+        160,
+        786
+      ]
+    },
+    "leg_front_right": {
+      "file": "leg_front_right.png",
+      "width": 127,
+      "height": 279,
+      "source_box": [
+        166,
+        498,
+        302,
+        786
+      ]
+    },
+    "leg_hind_left": {
+      "file": "leg_hind_left.png",
+      "width": 161,
+      "height": 267,
+      "source_box": [
+        302,
+        544,
+        470,
+        822
+      ]
+    },
+    "leg_hind_right": {
+      "file": "leg_hind_right.png",
+      "width": 151,
+      "height": 258,
+      "source_box": [
+        474,
+        558,
+        634,
+        826
+      ]
+    },
+    "tail": {
+      "file": "tail.png",
+      "width": 242,
+      "height": 358,
+      "source_box": [
+        608,
+        550,
+        854,
+        918
+      ]
+    },
+    "collar": {
+      "file": "collar.png",
+      "width": 163,
+      "height": 71,
+      "source_box": [
+        844,
+        566,
+        1014,
+        646
+      ]
+    },
+    "bell": {
+      "file": "bell.png",
+      "width": 64,
+      "height": 64,
+      "source_box": [
+        888,
+        648,
+        962,
+        720
+      ]
+    },
+    "paw_tag": {
+      "file": "paw_tag.png",
+      "width": 93,
+      "height": 108,
+      "source_box": [
+        872,
+        716,
+        974,
+        832
+      ]
+    },
+    "fur_tuft": {
+      "file": "fur_tuft.png",
+      "width": 310,
+      "height": 143,
+      "source_box": [
+        36,
+        788,
+        356,
+        935
+      ]
+    }
+  }
+}

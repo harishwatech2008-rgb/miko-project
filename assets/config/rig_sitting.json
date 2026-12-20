@@ -1,0 +1,148 @@
+{
+  "name": "miko_sitting_rig",
+  "version": "1.0",
+  "canvas_width": 540,
+  "canvas_height": 550,
+  "parts": {
+    "tail": {
+      "path": "assets/processed/body_parts/tail.png",
+      "z_index": 0,
+      "anchor_x": 384,
+      "anchor_y": 430,
+      "scale": 0.72,
+      "pivot_nx": 0.22,
+      "pivot_ny": 0.85
+    },
+    "body": {
+      "path": "assets/processed/body_parts/body_sitting.png",
+      "z_index": 10,
+      "anchor_x": 244,
+      "anchor_y": 528,
+      "scale": 0.72,
+      "pivot_nx": 0.5,
+      "pivot_ny": 1.0
+    },
+    "collar": {
+      "path": "assets/processed/body_parts/collar.png",
+      "z_index": 20,
+      "anchor_x": 242,
+      "anchor_y": 334,
+      "scale": 0.86,
+      "pivot_nx": 0.5,
+      "pivot_ny": 0.5
+    },
+    "paw_tag": {
+      "path": "assets/processed/body_parts/paw_tag.png",
+      "z_index": 25,
+      "anchor_x": 238,
+      "anchor_y": 370,
+      "scale": 0.44,
+      "pivot_nx": 0.5,
+      "pivot_ny": 0.1
+    },
+    "bell": {
+      "path": "assets/processed/body_parts/bell.png",
+      "z_index": 30,
+      "anchor_x": 238,
+      "anchor_y": 340,
+      "scale": 0.50,
+      "pivot_nx": 0.5,
+      "pivot_ny": 0.15
+    },
+    "head": {
+      "path": "assets/processed/expressions/02_neutral.png",
+      "z_index": 40,
+      "anchor_x": 244,
+      "anchor_y": 322,
+      "scale": 1.44,
+      "pivot_nx": 0.5,
+      "pivot_ny": 0.94
+    }
+  },
+  "expressions": {
+    "neutral": {
+      "label": "Neutral",
+      "path": "assets/processed/expressions/02_neutral.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    },
+    "happy_wink": {
+      "label": "Happy Wink",
+      "path": "assets/processed/body_parts/head_wink.png",
+      "scale": 0.94,
+      "can_blink": false,
+      "blink_expression": null
+    },
+    "joyful": {
+      "label": "Joyful",
+      "path": "assets/processed/expressions/07_joyful.png",
+      "scale": 1.44,
+      "can_blink": false,
+      "blink_expression": null
+    },
+    "excited": {
+      "label": "Excited (Stars)",
+      "path": "assets/processed/expressions/08_excited_stars.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "joyful"
+    },
+    "curious": {
+      "label": "Curious (?)",
+      "path": "assets/processed/expressions/11_curious.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    },
+    "blushing": {
+      "label": "Blushing",
+      "path": "assets/processed/expressions/10_blushing.png",
+      "scale": 1.44,
+      "can_blink": false,
+      "blink_expression": null
+    },
+    "sleepy": {
+      "label": "Sleepy",
+      "path": "assets/processed/expressions/06_sleepy.png",
+      "scale": 1.44,
+      "can_blink": false,
+      "blink_expression": null
+    },
+    "surprised": {
+      "label": "Surprised",
+      "path": "assets/processed/expressions/03_surprised.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    },
+    "angry": {
+      "label": "Angry / Naughty",
+      "path": "assets/processed/expressions/04_angry.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    },
+    "sad": {
+      "label": "Sad",
+      "path": "assets/processed/expressions/05_sad.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    },
+    "crying": {
+      "label": "Crying",
+      "path": "assets/processed/expressions/09_crying.png",
+      "scale": 1.44,
+      "can_blink": false,
+      "blink_expression": null
+    },
+    "begging": {
+      "label": "Begging (Hearts)",
+      "path": "assets/processed/expressions/12_begging_hearts.png",
+      "scale": 1.44,
+      "can_blink": true,
+      "blink_expression": "sleepy"
+    }
+  }
+}

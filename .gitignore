@@ -1,0 +1,21 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs, local models, user memory DB & build artifacts
+logs/
+models/
+data/
+backups/
+build/
+dist/
+*.spec
+.env
+
+# IDE / OS files
+.vscode/
+.DS_Store
+Thumbs.db
